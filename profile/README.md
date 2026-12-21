@@ -1,12 +1,25 @@
-## Hi there 👋
+<div align="center">
 
-<!--
+# Connect-Student
 
-**Here are some ideas to get you started:**
+**중·고등학생(고교학점제)과 대학생, 졸업생·선배를 잇는 학교 생활·커뮤니티 플랫폼을 만드는 2인 팀**
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+![Status](https://img.shields.io/badge/Status-Building%20MVP-blue?style=for-the-badge)
+![Target](https://img.shields.io/badge/Target-Middle%20%C2%B7%20High%20%C2%B7%20University%20%26%20Alumni-green?style=for-the-badge)
+
+</div>
+
+---
+
+## 핵심 방향
+
+- **NEIS 기반 급식·시간표 자동 연동** — 학교 생활 정보를 따로 찾지 않아도 바로 확인
+- **고교학점제 선택과목·이동수업** — 선택과목과 이동수업 일정을 한눈에
+- **반·학교·지역 3단 게시판·채팅** — 우리 반에서 학교, 지역까지 이어지는 소통
+- **졸업생·대학 선배 인증 Q&A** — 진학·멘토링 질문과 동창 연결
+
+> 고등학교 학교 생활을 중심으로 하며, 대학생은 진학 Q&A·멘토링과 동창 연결로 함께합니다. 대학 수강신청·시간표 커뮤니티와는 별개입니다.
+
+## 내부 문서 안내
+
+> 상세 PRD, 아키텍처, API 명세, 멀티레포 AI 지침은 조직 멤버 전용 비공개 `HUB` 저장소에서 관리합니다.
