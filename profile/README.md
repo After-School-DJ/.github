@@ -2,7 +2,7 @@
 
 # After-School-DJ
 
-**애프터스쿨(AfterSchool)** — 중·고등학생과 대학생, 졸업생·선배를 잇는 학교 생활·커뮤니티 플랫폼을 만드는 2인 팀
+**애프터스쿨(AfterSchool)** — 중·고등학생과 대학생, 졸업생·선배를 잇는 학교 생활·커뮤니티 플랫폼
 
 ![Status](https://img.shields.io/badge/Status-Building%20MVP-blue?style=for-the-badge)
 ![Target](https://img.shields.io/badge/Target-Middle%20%C2%B7%20High%20%C2%B7%20University%20%26%20Alumni-green?style=for-the-badge)
